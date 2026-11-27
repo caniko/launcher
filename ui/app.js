@@ -572,6 +572,7 @@ async function loadConfig() {
     noUpdateCheck: c.BLIZZNUX_NO_UPDATE_CHECK === "1",
   };
   if (packager.noUpdateCheck) $("#update").classList.add("hidden");
+  if (c.CURRENT_DPI) $("#dpi").value = c.CURRENT_DPI;
   refreshAccount();
   const off = document.querySelector(`input[name=offload][value="${c.OFFLOAD || "auto"}"]`) || document.querySelector('input[name=offload][value="auto"]');
   off.checked = true;
